@@ -1,0 +1,35 @@
+{
+  "titulo": "Por trás dos holofotes — Transtorno de Personalidade Histriônica",
+  "capitulo": "Capítulo 1 — Abertura (exemplo curto)",
+  "vozes": {
+    "narrador":  { "voice": "pt-BR-AntonioNeural",             "rate": "-6%", "pitch": "-8Hz" },
+    "valentina": { "voice": "pt-BR-ThalitaMultilingualNeural", "rate": "+4%", "pitch": "+10Hz" },
+    "otavio":    { "voice": "pt-BR-AntonioNeural",             "rate": "+6%", "pitch": "+16Hz" },
+    "camila":    { "voice": "pt-BR-FranciscaNeural",           "rate": "+8%", "pitch": "+4Hz" },
+    "rui":       { "voice": "pt-BR-AntonioNeural",             "rate": "+4%", "pitch": "-18Hz" }
+  },
+  "falas": [
+    { "id": "c1_01", "speaker": "narrador",  "pausaDepois": 0.5,
+      "text": "Toda festa tem seus holofotes. E, nesta noite, eles parecem ter dona." },
+    { "id": "c1_02", "speaker": "valentina", "pausaDepois": 0.3,
+      "text": "E então, queridos, no meio do terceiro ato, a cortina despencou! E eu? Continuei cantando. Sozinha. Sob aplausos!" },
+    { "id": "c1_03", "speaker": "otavio",    "pausaDepois": 0.6,
+      "text": "Ela não está exagerando. Bom... só um pouquinho." },
+    { "id": "c1_04", "speaker": "camila",    "pausaDepois": 0.2,
+      "text": "Gente, desculpa interromper! Eu fui aprovada no mestrado em Lisboa!" },
+    { "id": "c1_05", "speaker": "rui",       "pausaDepois": 0.5,
+      "text": "Que incrível, Camila! Conta tudo!" },
+    { "id": "c1_06", "speaker": "narrador",  "pausaDepois": 0.4,
+      "text": "Em segundos, o centro da sala muda de lugar. E Valentina sente isso no corpo inteiro." },
+    { "id": "c1_07", "speaker": "valentina", "pausaDepois": 0.3,
+      "text": "Lisboa? Que lindo... Ai! Acho que torci o tornozelo! Otávio, me segura, eu estou quase desmaiando!" },
+    { "id": "c1_08", "speaker": "otavio",    "pausaDepois": 0.9,
+      "text": "Val... você está sentada." },
+    { "id": "c1_09", "speaker": "narrador",  "pausaDepois": 0.4,
+      "text": "Gostar de atenção é humano. Quase todo mundo gosta de ser visto, ouvido e admirado." },
+    { "id": "c1_10", "speaker": "narrador",  "pausaDepois": 0.5,
+      "text": "Mas, quando a busca por atenção se torna um padrão persistente, rígido, presente em muitas situações, e passa a causar sofrimento e prejuízos nas relações, podemos estar diante de algo diferente." },
+    { "id": "c1_11", "speaker": "narrador",  "pausaDepois": 1.5,
+      "text": "Esta é uma história fictícia, criada para fins educativos. E ela começa por trás dos holofotes." }
+  ]
+}

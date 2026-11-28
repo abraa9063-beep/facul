@@ -1,0 +1,7 @@
+node_modules/
+build/
+out/
+.claude/
+src/data/timeline_cap1_backup.json
+*.log
+__pycache__/

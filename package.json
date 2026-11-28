@@ -1,0 +1,27 @@
+{
+  "name": "por-tras-dos-holofotes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video academico animado sobre o Transtorno de Personalidade Histrionica (Remotion)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render HolofotesFilme out/por-tras-dos-holofotes.mp4",
+    "tsc": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/google-fonts": "^4.0.547",
+    "@remotion/media-utils": "^4.0.547",
+    "@remotion/three": "^4.0.547",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.547",
+    "three": "^0.171.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/three": "^0.171.0",
+    "typescript": "^7.0.2"
+  }
+}
